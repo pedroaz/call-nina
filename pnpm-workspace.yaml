@@ -7,7 +7,7 @@ catalog:
   "@types/node": 24.13.3
   electron: 42.11.16
   typescript: 6.0.3
-  vite: 8.2.4
+  vite: 8.2.6
   yaml: 2.9.0
   zod: 4.6.7
 
